@@ -1,0 +1,10 @@
+<div class="container py-4">
+<h3>Order History</h3>
+<div class="card mb-3" *ngFor="let order of orders$ | async">
+<div class="card-body">
+<h6>Order #{{ order.id }}</h6>
+<p>Total: ${{ order.totalAmount }}</p>
+<small class="text-muted">{{ order.createdAt }}</small>
+</div>
+</div>
+</div>

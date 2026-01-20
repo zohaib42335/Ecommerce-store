@@ -1,0 +1,161 @@
+
+:root {
+--brand-primary: #121212;
+--brand-secondary: #ffffff;
+--brand-accent: #5c6ac4; /* Shopify purple */
+--brand-muted: #f6f6f7;
+}
+
+
+body {
+font-family: 'Inter', 'Segoe UI', sans-serif;
+background-color: var(--brand-muted);
+}
+/* NAVBAR (SHOPIFY STYLE) */
+/* ======================  */
+
+
+.navbar {
+background-color: var(--brand-secondary) !important;
+border-bottom: 1px solid #e5e5e5;
+}
+
+
+.navbar-brand {
+font-weight: 700;
+color: var(--brand-primary) !important;
+}
+
+
+.nav-link {
+color: var(--brand-primary) !important;
+font-weight: 500;
+}
+
+
+.btn-accent {
+background-color: var(--brand-accent);
+color: #fff;
+border-radius: 8px;
+}
+/* ======================
+PRODUCT CARDS (SHOPIFY FEEL)
+====================== */
+
+
+.card {
+border: none;
+border-radius: 14px;
+transition: all 0.25s ease;
+}
+
+
+.card:hover {
+transform: translateY(-4px);
+box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+
+.card-img-top {
+border-top-left-radius: 14px;
+border-top-right-radius: 14px;
+height: 220px;
+object-fit: cover;
+}
+.card-title {
+font-size: 0.95rem;
+font-weight: 600;
+}
+
+
+
+
+/* ======================
+BUTTONS
+====================== */
+
+
+.btn-primary {
+background-color: var(--brand-primary);
+border: none;
+border-radius: 10px;
+}
+
+
+.btn-primary:hover {
+background-color: #3c418a;
+color: white;
+}
+.btn-outline-primary {
+border-radius: 10px;
+}
+
+
+
+
+/* ======================
+FORMS (SHOPIFY-LIKE)
+====================== */
+
+
+.form-control {
+border-radius: 10px;
+padding: 0.75rem 1rem;
+border: 1px solid #dcdcdc;
+}
+
+
+.form-control:focus {
+border-color: var(--brand-accent);
+box-shadow: 0 0 0 0.15rem rgba(92,106,196,.25);
+}
+/* ======================
+CART MINI DROPDOWN
+====================== */
+
+
+.dropdown-menu {
+border-radius: 14px;
+box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+
+
+
+/* ======================
+CHECKOUT CARD
+====================== */
+
+
+.checkout-card {
+background: #fff;
+border-radius: 18px;
+padding: 2rem;
+box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+/* ======================
+FOOTER
+====================== */
+
+
+footer {
+background: var(--brand-secondary);
+border-top: 1px solid #e5e5e5;
+}
+
+
+
+
+/* ======================
+UX MICRO-INTERACTIONS
+====================== */
+
+
+button {
+transition: all .2s ease;
+}
+
+
+button:active {
+transform: scale(.97);
+}

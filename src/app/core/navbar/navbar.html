@@ -1,0 +1,35 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+<a class="navbar-brand" routerLink="/">Almasoom Store</a>
+
+
+<div class="collapse navbar-collapse">
+<ul class="navbar-nav me-auto">
+<li class="nav-item"><a class="nav-link" routerLink="/">Products</a></li>
+<li class="nav-item" *ngIf="isLoggedIn$ | async"><a class="nav-link" routerLink="/orders">Orders</a></li>
+</ul>
+
+
+<div class="d-flex align-items-center">
+<!-- MINI CART -->
+<div class="dropdown me-3" *ngIf="cartCount$ | async as count">
+<button class="btn btn-outline-light dropdown-toggle" data-bs-toggle="dropdown">
+Cart <span class="badge bg-danger">{{ count }}</span>
+</button>
+<ul class="dropdown-menu dropdown-menu-end p-3" style="min-width:300px">
+<li *ngFor="let item of cartItems$ | async">
+<small>{{ item.product.title }} ({{ item.quantity }})</small>
+</li>
+<li><hr class="dropdown-divider"></li>
+<li><a routerLink="/cart" class="btn btn-sm btn-primary w-100">View Cart</a></li>
+</ul>
+</div>
+
+
+<!-- AUTH -->
+<button *ngIf="!(isLoggedIn$ | async)" routerLink="/login" class="btn btn-outline-light">Login</button>
+<button *ngIf="isLoggedIn$ | async" class="btn btn-danger" (click)="logout()">Logout</button>
+</div>
+</div>
+</div>
+</nav>
